@@ -1,0 +1,33 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+}
+
+.widget {
+    padding: 100px 88px;
+    text-align: center;
+}
+
+.change-color {
+    width: 148px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 8px 16px;
+    outline: none;
+    border: none;
+    background-color: #4E75FF;
+    font-weight: 500;
+    font-size: 16px;
+    color: #fff;
+    transition: background-color ease-in-out 250ms;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+button:hover {
+    background-color: #6C8CFF;
+}
