@@ -10,5 +10,5 @@ const colorText = document.querySelector(".color");
 
 btn.addEventListener("click", event => {
   body.style.backgroundColor = getRandomHexColor();
-  colorText.textContent = getRandomHexColor();
+  colorText.textContent = body.style.backgroundColor;
 });

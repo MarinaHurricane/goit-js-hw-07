@@ -25,17 +25,32 @@ const images = [
   }
 ];
 
-const list = document.querySelector("ul");
+// const list = document.querySelector("ul");
 
 
-images.forEach(image => {
-  const liElement = document.createElement("li");
-  const imageCreate = document.createElement("img");
-  imageCreate.setAttribute("src", image.url);
-  imageCreate.setAttribute("alt", image.alt);
-  liElement.append(imageCreate);
-  list.append(liElement);
-});
+// images.forEach(image => {
+//   const liElement = document.createElement("li");
+//   const imageCreate = document.createElement("img");
+//   imageCreate.setAttribute("src", image.url);
+//   imageCreate.setAttribute("alt", image.alt);
+//   liElement.append(imageCreate);
+//   list.append(liElement);
+// });
+
+
+
+const gallery = document.querySelector(".gallery");
+
+gallery.append(
+  ...images.map(image => {
+    const li = document.createElement("li");
+    const img = document.createElement("img");
+    img.setAttribute("src", image.url);
+    img.setAttribute("alt", image.alt);
+    li.append(img);
+    return li;
+  })
+);
 
 
 
